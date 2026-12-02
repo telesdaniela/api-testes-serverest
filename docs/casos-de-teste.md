@@ -42,7 +42,6 @@ Testes manuais de API realizados com o **Postman** na API pública [ServeRest](h
 | **Body** | Todos os campos, com o `nome` alterado |
 | **Esperado** | 200 OK, "Registro alterado com sucesso" |
 | **Obtido** | 200 OK, `"message": "Registro alterado com sucesso"` |
-| **Conferência** | ⚠️ Confirmar via CT03 se o nome foi alterado |
 | **Status** | ✅ Passou |
 
 ### CT05 - Deletar usuário
